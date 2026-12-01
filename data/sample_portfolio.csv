@@ -1,0 +1,6 @@
+security_id,weight
+AAPL,0.25
+MSFT,0.30
+GOOGL,0.20
+AMZN,0.15
+FB,0.10

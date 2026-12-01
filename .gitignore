@@ -1,0 +1,33 @@
+# factor_models — code only on GitHub: no build output, no run outputs.
+# (data/*.csv sample files are test fixtures and stay tracked.)
+
+# CMake build tree (incl. FetchContent downloads in _deps/)
+build/
+
+# Run outputs
+fundamental_out/
+*_out/
+attribution/
+
+# In-source build artifacts, if ever built outside build/
+*.o
+*.a
+*.so
+*.dylib
+/risk_model
+/correlation
+/portfolio_attribution
+/fundamental_model
+/factor_tests
+notes.txt
+
+
+# Local environment / secrets (ClickHouse password lives in env or .env)
+.env
+
+# Logs and editor / OS noise
+*.log
+*.swp
+*~
+.DS_Store
+._*
